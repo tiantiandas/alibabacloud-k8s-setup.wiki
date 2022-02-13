@@ -13,3 +13,8 @@ Just like CSI, the AlibabaCloud CCM(Cloud Controller Manager) also works between
 So far, for better use, we still need to put in the last necessary effort: [Setup Nginx ingress controller](https://github.com/tiantiandas/alibabacloud-k8s-setup/wiki/7.-Setup-Nginx-Ingress-Controller) to handle all requests towards the cluster, not only for HTTP but also TCP/UDP.
 
 Hooray!
+
+----
+Reference:
+- [GitHub: AlibabaCloud CCM](https://github.com/kubernetes/cloud-provider-alibaba-cloud)
+- [GitHub: AlibabaCLoud CSI Driver](https://github.com/kubernetes-sigs/alibaba-cloud-csi-driver)
